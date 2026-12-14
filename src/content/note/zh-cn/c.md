@@ -109,7 +109,7 @@ Buffer(Buffer&& other) noexcept {
 
 最后，他在我的电脑上跑出了下面的成绩：
 
-![benchmark](https://static.maredevi.fun/piclist/20251222175923679.png)
+![benchmark](https://static.maredevi.moe/piclist/20251222175923679.png)
 
 可以看到，利用移动构造，我们比拷贝构造快了整整 28.25 倍！
 

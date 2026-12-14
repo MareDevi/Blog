@@ -98,13 +98,13 @@ struct MyTaskState {
 
 运行结果：
 
-![no pin 运行结果](https://static.maredevi.fun/piclist/20251224211601389.png)
+![no pin 运行结果](https://static.maredevi.moe/piclist/20251224211601389.png)
 
 #### With Pin
 
 运行结果：
 
-![with pin 运行结果](https://static.maredevi.fun/piclist/20251224212006062.png)
+![with pin 运行结果](https://static.maredevi.moe/piclist/20251224212006062.png)
 
 ## About C++
 
