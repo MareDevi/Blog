@@ -25,7 +25,7 @@ pub trait Iterator {
 }
 ```
 
-![](https://static.maredevi.fun/piclist/20260106210858679.png)
+![](https://static.maredevi.moe/piclist/20260106210858679.png)
 
 ### 迭代器的三种形态
 
